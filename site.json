@@ -29,17 +29,28 @@
   "platform": "android",
   "siteUrl": "https://livetranslator-ai.vercel.app",
   "hosting": "vercel",
+  "siteFeatures": [
+    "Tap to Speak (voice translation)",
+    "Live Conversation (face-to-face talk)",
+    "Image Translate (camera, signs, documents)",
+    "Travel scenarios (menu, signs, hotel, emergency)",
+    "Phrase Dialogue (travel phrases, 100+ languages)",
+    "Screen Translator",
+    "Smart Dictionary",
+    "Type to translate",
+    "Customize Home",
+    "History & favorites"
+  ],
   "images": [
-    { "file": "assets/img/screen-home.png", "source": "pm-upload", "original": "screenshot-01.png" },
-    { "file": "assets/img/screen-scenarios.png", "source": "pm-upload", "original": "screenshot-02.png" },
-    { "file": "assets/img/screen-phrases.png", "source": "pm-upload", "original": "screenshot-03.png" },
-    { "file": "assets/img/screen-languages.png", "source": "pm-upload", "original": "screenshot-04.png" },
-    { "file": "assets/img/screen-customize.png", "source": "pm-upload", "original": "screenshot-05.png" },
-    { "file": "assets/img/screen-conversation.png", "source": "pm-upload", "original": "screenshot-07.png" },
-    { "file": "assets/img/screen-voice-listening.png", "source": "pm-upload", "original": "screenshot-08.png" },
-    { "file": "assets/img/screen-voice-result.png", "source": "pm-upload", "original": "screenshot-09.png" },
-    { "file": "assets/img/screen-camera.png", "source": "pm-upload", "original": "screenshot-10.png" },
-    { "file": "assets/img/screen-image-result.png", "source": "pm-upload", "original": "screenshot-11.png" },
-    { "file": "assets/img/screen-menu.png", "source": "pm-upload", "original": "screenshot-12.png" }
+    { "file": "assets/img/screen-home.webp", "source": "pm-upload", "original": "screenshot-01.png", "feature": "Hero / gallery (home)" },
+    { "file": "assets/img/screen-voice-result.webp", "source": "pm-upload", "original": "screenshot-09.png", "feature": "Hero / gallery (voice result)" },
+    { "file": "assets/img/screen-voice-listening.webp", "source": "pm-upload", "original": "screenshot-08.png", "feature": "Tap to Speak" },
+    { "file": "assets/img/screen-conversation.webp", "source": "pm-upload", "original": "screenshot-07.png", "feature": "Live Conversation" },
+    { "file": "assets/img/screen-camera.webp", "source": "pm-upload", "original": "screenshot-10.png", "feature": "Image Translate" },
+    { "file": "assets/img/screen-image-result.webp", "source": "pm-upload", "original": "screenshot-11.png", "feature": "Image Translate" },
+    { "file": "assets/img/screen-menu.webp", "source": "pm-upload", "original": "screenshot-12.png", "feature": "Travel scenarios" },
+    { "file": "assets/img/screen-scenarios.webp", "source": "pm-upload", "original": "screenshot-02.png", "feature": "Travel scenarios" },
+    { "file": "assets/img/screen-phrases.webp", "source": "pm-upload", "original": "screenshot-03.png", "feature": "Phrase Dialogue" },
+    { "file": "assets/img/screen-languages.webp", "source": "pm-upload", "original": "screenshot-04.png", "feature": "Phrase Dialogue" }
   ]
 }
