@@ -20,6 +20,9 @@ A static landing site for the **Ai Translator** Android app on Google Play. Plai
 
 ## After deploying
 
-- **app-ads.txt** must be reachable at `https://<your-domain>/app-ads.txt`, and that domain must match the developer website listed on Google Play.
-- **Privacy Policy URL** to enter on Google Play: `https://<your-domain>/policies.html`.
-- Once the domain is known, add `siteUrl` to `site.json`, add a `Sitemap:` line to `robots.txt`, and create `sitemap.xml`.
+Site URL: `https://livetranslator-ai.vercel.app` (hosted on Vercel).
+
+- **app-ads.txt** must be reachable at `https://livetranslator-ai.vercel.app/app-ads.txt`, and that domain must match the developer website listed on Google Play.
+- **Privacy Policy URL** to enter on Google Play: `https://livetranslator-ai.vercel.app/policies.html`.
+- **Data deletion URL** (Google Play › Data safety): `https://livetranslator-ai.vercel.app/policies.html#delete-data`.
+- If the domain changes, update `siteUrl` in `site.json`, the `Sitemap:` line in `robots.txt`, `sitemap.xml` and the canonical / Open Graph URLs in the HTML pages.
